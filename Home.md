@@ -1,5 +1,12 @@
 Welcome to the boiler wiki!
 
+## Add istio sidecar container automatically. 
+
+Just add this label:
+
+```
+kubectl label namespace default istio-injection=enabled
+```
 
 ## Grafana Dashboard:
 
