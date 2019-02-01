@@ -1,0 +1,8 @@
+ - Each service must have its own GitHub repo.  
+ - You must have a single `DockerFile` at the root.
+ - You must have unittests.
+ - Must have a well-written `README.md`.
+ - Must run tests.
+ - Versioning will happen at a Release level and follow the `major.minor.patch` approach.
+ - Master will always be deployed to staging.
+ - You must set up your build process on Google Cloud Build.
